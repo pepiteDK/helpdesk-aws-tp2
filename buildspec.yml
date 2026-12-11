@@ -1,0 +1,20 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.9
+  build:
+    commands:
+      - python -m compileall app
+      - test -f wsgi.py
+      - test -f requirements.txt
+      - test -f appspec.yml
+      - test -d scripts
+      - test -f deploy/helpdesk.service
+      - chmod +x scripts/*.sh
+
+artifacts:
+  files:
+    - '**/*'
+  discard-paths: no
