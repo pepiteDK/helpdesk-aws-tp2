@@ -6,7 +6,7 @@
   <div class="counter"><strong>{{ tickets|length }}</strong><span>demande(s)</span></div>
 </section>
 <section class="panel">
-  <h2>Créer une demande</h2>
+  <h2>Créer une demande (V2)</h2>
   <form method="post" action="{{ url_for('main.create_ticket') }}">
     <div class="fields">
       <label>Nom complet<input name="requester" maxlength="100" required placeholder="Ex. Awa Diop"></label>
